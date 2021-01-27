@@ -7,3 +7,4 @@ Apache2 is a complex piece of software and with editing files you do need a work
 * php(x) x being the php version you have this software was developed using PHP 7 so I would install that 
 * rewrite 
 * browsecap (required for nation flags on window clients)
+* php7.x-gmp (required for steam ID lookup) 
